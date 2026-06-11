@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mariana Spaca · Nutricionista</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream:   #F5F0E8;
+    --sand:    #EDE6D8;
+    --caramel: #C4A882;
+    --bark:    #7A6248;
+    --dark:    #2E2519;
+    --muted:   #9E8E7A;
+  }
+
+  body {
+    background: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 24px 64px;
+  }
+
+  .content {
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .section-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--caramel);
+    font-weight: 500;
+    margin-bottom: 14px;
+  }
+
+  .servicos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  a.servico-card { text-decoration: none; display: flex; }
+  .servico-card {
+    background: white;
+    border-radius: 14px;
+    padding: 20px 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    border: 1px solid #EDE6D8;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .servico-card:hover {
+    border-color: var(--caramel);
+    transform: translateY(-1px);
+  }
+
+  .servico-icon {
+    width: 40px; height: 40px;
+    border-radius: 10px;
+    background: var(--sand);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .servico-info { flex: 1; }
+
+  .servico-title {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 5px;
+    letter-spacing: 0.2px;
+  }
+
+  .servico-desc {
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.5;
+    font-weight: 300;
+  }
+
+  .servico-badge {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--bark);
+    background: #C4A88220;
+    padding: 3px 8px;
+    border-radius: 20px;
+    font-weight: 500;
+    white-space: nowrap;
+    align-self: flex-start;
+    margin-top: 2px;
+  }
+
+  .cta-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--dark);
+    color: var(--cream);
+    padding: 18px 24px;
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    transition: background 0.2s, transform 0.15s;
+  }
+
+  .btn-whatsapp:hover {
+    background: var(--bark);
+    transform: translateY(-1px);
+  }
+
+  .btn-instagram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: transparent;
+    color: var(--muted);
+    padding: 14px 24px;
+    border-radius: 14px;
+    font-size: 13px;
+    font-weight: 400;
+    text-decoration: none;
+    border: 1px solid #EDE6D8;
+    transition: border-color 0.2s, color 0.2s;
+  }
+
+  .btn-instagram:hover {
+    border-color: var(--caramel);
+    color: var(--bark);
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 15px;
+    color: var(--caramel);
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+  }
+
+  .footer-crn {
+    font-size: 11px;
+    color: #C4A88288;
+    letter-spacing: 1px;
+  }
+
+  @media (max-width: 480px) {
+    body { padding: 32px 20px 48px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="content">
+
+  <div>
+    <div class="section-label">como posso te ajudar</div>
+    <div class="servicos">
+
+      <a class="servico-card" href="https://wa.me/5519997155553?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Plano%20Fam%C3%ADlia." target="_blank">
+        <div class="servico-icon">👨‍👩‍👧‍👦</div>
+        <div class="servico-info">
+          <div class="servico-title">Plano Família</div>
+          <div class="servico-desc">A saúde começa em casa. Atendimento individual para cada membro da família, com desconto especial por pacote.</div>
+        </div>
+        <div class="servico-badge">novo</div>
+      </a>
+
+      <a class="servico-card" href="https://wa.me/5519997155553?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20Consultoria%20de%20Introdu%C3%A7%C3%A3o%20Alimentar." target="_blank">
+        <div class="servico-icon">🥦</div>
+        <div class="servico-info">
+          <div class="servico-title">Consultoria de Introdução Alimentar</div>
+          <div class="servico-desc">Seu bebê está chegando nos 6 meses e você não sabe por onde começar? É aqui.</div>
+        </div>
+      </a>
+
+      <a class="servico-card" href="https://wa.me/5519997155553?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Acompanhamento%20Nutricional%20Infantil." target="_blank">
+        <div class="servico-icon">👧🏽</div>
+        <div class="servico-info">
+          <div class="servico-title">Acompanhamento Nutricional Infantil</div>
+          <div class="servico-desc">Reeducação alimentar para crianças e adolescentes.</div>
+        </div>
+      </a>
+
+      <a class="servico-card" href="https://wa.me/5519997155553?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20Nutri%C3%A7%C3%A3o%20Esportiva." target="_blank">
+        <div class="servico-icon">🦾</div>
+        <div class="servico-info">
+          <div class="servico-title">Nutrição Esportiva</div>
+          <div class="servico-desc">Consulta individual com foco em performance, disposição e bem-estar.</div>
+        </div>
+      </a>
+
+      <a class="servico-card" href="https://wa.me/5519997155553?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Card%C3%A1pio%20do%20M%C3%AAs." target="_blank">
+        <div class="servico-icon">🗓️</div>
+        <div class="servico-info">
+          <div class="servico-title">Cardápio do Mês</div>
+          <div class="servico-desc">Um cardápio qualitativo e variado para organizar sua alimentação, sem foco em calorias, com foco em qualidade e praticidade no dia a dia.</div>
+        </div>
+        <div class="servico-badge">acessível</div>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="cta-section">
+    <div class="section-label">agendar consulta</div>
+    <a class="btn-whatsapp" href="https://wa.me/5519997155553?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank">
+      📲 Agendar pelo WhatsApp
+    </a>
+  </div>
+
+  <div class="footer">
+    <div class="footer-name">Mariana Spaca</div>
+    <div class="footer-crn">Nutricionista • CRN-3 83636</div>
+  </div>
+
+</div>
+
+</body>
+</html>
